@@ -1,0 +1,90 @@
+﻿using CapaEntidades;
+using System;
+using System.Collections.Generic;
+using System.Data;
+using System.Data.SqlClient;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace CapaDatos
+{
+    public class ClientesDAL
+    {
+        public List<Clientes> Listar()
+        {
+            List<Clientes> lista = new List<Clientes>();
+
+            using (SqlConnection cn = Conexion.ObtenerConexion())
+            {
+                SqlCommand cmd = new SqlCommand("sp_listar_clientes", cn);
+                cmd.CommandType = CommandType.StoredProcedure;
+                cn.Open();
+
+                SqlDataReader dr = cmd.ExecuteReader();
+                while (dr.Read())
+                {
+                    lista.Add(new Clientes
+                    {
+                        id_cliente = (int)dr["id_cliente"],
+                        nombre = dr["nombre"].ToString(),
+                        direccion = dr["direccion"].ToString(),
+                        telefono = dr["telefono"].ToString(),
+                        correo = dr["correo"].ToString(),
+                        estado = (int)dr["estado"]
+                    });
+                }
+            }
+            return lista;
+        }
+
+        public void Insertar(Clientes cliente)
+        {
+            using (SqlConnection cn = Conexion.ObtenerConexion())
+            {
+                SqlCommand cmd = new SqlCommand("sp_crear_cliente", cn);
+                cmd.CommandType = CommandType.StoredProcedure;
+
+                cmd.Parameters.AddWithValue("@nombre", cliente.nombre);
+                cmd.Parameters.AddWithValue("@direccion", cliente.direccion);
+                cmd.Parameters.AddWithValue("@telefono", cliente.telefono);
+                cmd.Parameters.AddWithValue("@correo", cliente.correo);
+
+                cn.Open();
+                cmd.ExecuteNonQuery();
+            }
+        }
+
+        public void Actualizar(Clientes cliente)
+        {
+            using (SqlConnection cn = Conexion.ObtenerConexion())
+            {
+                SqlCommand cmd = new SqlCommand("sp_actualizar_cliente", cn);
+                cmd.CommandType = CommandType.StoredProcedure;
+
+                cmd.Parameters.AddWithValue("@id_cliente", cliente.id_cliente);
+                cmd.Parameters.AddWithValue("@nombre", cliente.nombre);
+                cmd.Parameters.AddWithValue("@direccion", cliente.direccion);
+                cmd.Parameters.AddWithValue("@telefono", cliente.telefono);
+                cmd.Parameters.AddWithValue("@correo", cliente.correo);
+
+                cn.Open();
+                cmd.ExecuteNonQuery();
+            }
+        }
+
+        public void Eliminar(Clientes cliente)
+        {
+            using (SqlConnection cn = Conexion.ObtenerConexion())
+            {
+                SqlCommand cmd = new SqlCommand("sp_eliminar_cliente", cn);
+                cmd.CommandType = CommandType.StoredProcedure;
+
+                cmd.Parameters.AddWithValue("@id_cliente", cliente.id_cliente);
+
+                cn.Open();
+                cmd.ExecuteNonQuery();
+            }
+        }
+    }
+}

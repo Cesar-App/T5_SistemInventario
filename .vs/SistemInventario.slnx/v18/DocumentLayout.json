@@ -1,0 +1,141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D98D337B-59B4-402B-8108-4E536E88F484}|CapaDatos\\CapaDatos.csproj|c:\\users\\admin\\source\\repos\\sisteminventario\\capadatos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D98D337B-59B4-402B-8108-4E536E88F484}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D067A3-08B2-4FDD-A8A0-9781C5B38BE9}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\capapresentacion\\frmmovimientos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3D067A3-08B2-4FDD-A8A0-9781C5B38BE9}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmmovimientos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D067A3-08B2-4FDD-A8A0-9781C5B38BE9}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\capapresentacion\\frmmdi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3D067A3-08B2-4FDD-A8A0-9781C5B38BE9}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmmdi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D067A3-08B2-4FDD-A8A0-9781C5B38BE9}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\capapresentacion\\reportes\\reportedetalle.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{D3D067A3-08B2-4FDD-A8A0-9781C5B38BE9}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\reportes\\reportedetalle.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D067A3-08B2-4FDD-A8A0-9781C5B38BE9}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\capapresentacion\\frmproveedores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3D067A3-08B2-4FDD-A8A0-9781C5B38BE9}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmproveedores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3D067A3-08B2-4FDD-A8A0-9781C5B38BE9}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\capapresentacion\\frmproveedores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3D067A3-08B2-4FDD-A8A0-9781C5B38BE9}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmproveedores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF4ED366-BDD4-408E-95FA-6D01749E2A1A}|CapaEntidades\\CapaEntidades.csproj|C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\capaentidades\\proveedores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF4ED366-BDD4-408E-95FA-6D01749E2A1A}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\proveedores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\CapaDatos\\Conexion.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\Conexion.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\CapaDatos\\Conexion.cs",
+              "RelativeToolTip": "CapaDatos\\Conexion.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T14:59:13.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmMovimientos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\CapaPresentacion\\FrmMovimientos.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmMovimientos.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\CapaPresentacion\\FrmMovimientos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmMovimientos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T14:47:52.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmMDI.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\CapaPresentacion\\FrmMDI.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmMDI.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\CapaPresentacion\\FrmMDI.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmMDI.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T14:36:14.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReporteDetalle.rdlc [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\CapaPresentacion\\Reportes\\ReporteDetalle.rdlc",
+              "RelativeDocumentMoniker": "CapaPresentacion\\Reportes\\ReporteDetalle.rdlc",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\CapaPresentacion\\Reportes\\ReporteDetalle.rdlc [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\Reportes\\ReporteDetalle.rdlc [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2026-04-10T12:16:07.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmProveedores.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\CapaPresentacion\\FrmProveedores.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmProveedores.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\CapaPresentacion\\FrmProveedores.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmProveedores.cs",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAiwKoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T01:41:46.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Proveedores.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\CapaEntidades\\Proveedores.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\Proveedores.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\CapaEntidades\\Proveedores.cs",
+              "RelativeToolTip": "CapaEntidades\\Proveedores.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T01:18:17.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmProveedores.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\CapaPresentacion\\FrmProveedores.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmProveedores.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\SistemInventario\\CapaPresentacion\\FrmProveedores.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmProveedores.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T12:00:56.437Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

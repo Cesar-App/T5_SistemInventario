@@ -1,0 +1,58 @@
+﻿using CapaEntidades;
+using System;
+using System.Collections.Generic;
+using System.Data;
+using System.Data.SqlClient;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace CapaDatos
+{
+    public class MovimientosDAL
+    {
+        public List<Movimientos> Listar()
+        {
+            List<Movimientos> lista = new List<Movimientos>();
+
+            using (SqlConnection cn = Conexion.ObtenerConexion())
+            {
+                SqlCommand cmd = new SqlCommand("sp_listar_movimientos", cn);
+                cmd.CommandType = CommandType.StoredProcedure;
+                cn.Open();
+
+                SqlDataReader dr = cmd.ExecuteReader();
+                while (dr.Read())
+                {
+                    lista.Add(new Movimientos
+                    {
+                        id_movimiento = (int)dr["id_movimiento"],
+                        tipo_movimiento = dr["tipo_movimiento"].ToString(),
+                        fecha = (DateTime)dr["fecha"],
+                        id_usuario = (int)dr["id_usuario"],
+                        id_proveedor = (int)dr["id_proveedor"],
+                        id_cliente = (int)dr["id_cliente"]
+                    });
+                }
+            }
+            return lista;
+        }
+        public void Insertar(Movimientos movimiento)
+        {
+            using (SqlConnection cn = Conexion.ObtenerConexion())
+            {
+                SqlCommand cmd = new SqlCommand("sp_crear_movimiento", cn);
+                cmd.CommandType = CommandType.StoredProcedure;
+
+                cmd.Parameters.AddWithValue("@tipo_movimiento", movimiento.tipo_movimiento);
+                cmd.Parameters.AddWithValue("@fecha", movimiento.fecha);
+                cmd.Parameters.AddWithValue("@id_usuario", movimiento.id_usuario);
+                cmd.Parameters.AddWithValue("@id_proveedor", movimiento.id_proveedor);
+                cmd.Parameters.AddWithValue("@id_cliente", movimiento.id_cliente);
+
+                cn.Open();
+                cmd.ExecuteNonQuery();
+            }
+        }
+    }
+}
